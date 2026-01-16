@@ -1,0 +1,21 @@
+{
+  "name": "@magicwrx/ui-playground",
+  "version": "0.0.5",
+  "private": false,
+  "publishConfig": { "registry": "https://npm.pkg.github.com" },
+  "files": ["dist", "README.md"],
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "react": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0"
+  }
+}
